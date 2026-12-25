@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King Bistro and Grille · Awolowo Avenue, Ibadan</title>
+<style>
+  :root { --ink:#1d1a17; --paper:#fbf7f1; --flame:#d9481c; --ember:#f2a33a; --char:#2b2622; --muted:#6f655c; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family: "Segoe UI", system-ui, sans-serif; background:var(--paper); color:var(--ink); line-height:1.55; }
+  .demo { background:var(--char); color:#f6e9d8; font-size:.85rem; text-align:center; padding:.5rem 1rem; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:1.1rem 6vw; }
+  .logo { font-weight:800; font-size:1.25rem; letter-spacing:.02em; }
+  .logo span { color:var(--flame); }
+  nav a { color:var(--ink); text-decoration:none; margin-left:1.4rem; font-weight:600; font-size:.95rem; }
+  .hero { padding:4.5rem 6vw 4rem; background:
+          radial-gradient(circle at 85% 20%, rgba(242,163,58,.35), transparent 45%),
+          linear-gradient(160deg, #2b2622 0%, #43271b 100%); color:#fff7ec; }
+  .hero h1 { font-size:clamp(2.2rem, 5vw, 3.6rem); line-height:1.1; max-width:14ch; }
+  .hero p { margin:1.1rem 0 2rem; max-width:46ch; color:#f3dcc4; font-size:1.1rem; }
+  .btn { display:inline-block; padding:.9rem 1.5rem; border-radius:999px; font-weight:700; text-decoration:none; margin:0 .6rem .6rem 0; }
+  .btn.main { background:var(--flame); color:#fff; }
+  .btn.ghost { border:2px solid #f3dcc4; color:#fff7ec; }
+  section { padding:3.5rem 6vw; }
+  h2 { font-size:1.9rem; margin-bottom:.4rem; }
+  .sub { color:var(--muted); margin-bottom:2rem; }
+  .menu { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:1.2rem; }
+  .dish { background:#fff; border-radius:16px; padding:1.3rem; box-shadow:0 2px 14px rgba(40,25,10,.07); }
+  .dish h3 { font-size:1.1rem; display:flex; justify-content:space-between; gap:1rem; }
+  .dish h3 b { color:var(--flame); white-space:nowrap; }
+  .dish p { color:var(--muted); font-size:.95rem; margin-top:.35rem; }
+  .note { margin-top:1.2rem; font-size:.9rem; color:var(--muted); font-style:italic; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:1.2rem; counter-reset:s; }
+  .step { padding:1.2rem; border-left:4px solid var(--ember); background:#fff; border-radius:0 12px 12px 0; }
+  .step::before { counter-increment:s; content:counter(s); font-weight:800; color:var(--flame); font-size:1.4rem; display:block; }
+  .visit { background:#f3e6d6; display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:2rem; }
+  .visit dt { font-weight:700; margin-top:.8rem; }
+  .visit dd { color:var(--muted); }
+  footer { padding:2rem 6vw; color:var(--muted); font-size:.85rem; }
+  @media (max-width:600px){ nav { display:none; } }
+</style>
+</head>
+<body>
+<div class="demo">Demo prepared for King Bistro and Grille. Dishes, prices and hours are examples, to be replaced with your real ones.</div>
+
+<header>
+  <div class="logo">King Bistro <span>&amp;</span> Grille</div>
+  <nav><a href="#menu">Menu</a><a href="#order">How to order</a><a href="#visit">Visit</a></nav>
+</header>
+
+<div class="hero">
+  <h1>Hot off the grill on Awolowo Avenue.</h1>
+  <p>Order your favourites in a few taps: pick up on your way, or have it brought to your door in Ibadan.</p>
+  <a class="btn main" href="#order">Order on WhatsApp</a>
+  <a class="btn ghost" href="#menu">See the menu</a>
+</div>
+
+<section id="menu">
+  <h2>Menu</h2>
+  <p class="sub">Example dishes. Your real menu goes here, and you can change it any time.</p>
+  <div class="menu">
+    <div class="dish"><h3>Grilled chicken & chips <b>₦ —</b></h3><p>Quarter or half chicken, flame-grilled, with chips and coleslaw.</p></div>
+    <div class="dish"><h3>Jollof rice combo <b>₦ —</b></h3><p>Smoky party jollof with plantain and your choice of protein.</p></div>
+    <div class="dish"><h3>Beef burger <b>₦ —</b></h3><p>Grilled beef patty, cheese, fresh veg and house sauce.</p></div>
+    <div class="dish"><h3>Peppered turkey <b>₦ —</b></h3><p>Grilled turkey wings tossed in pepper sauce.</p></div>
+    <div class="dish"><h3>Shawarma <b>₦ —</b></h3><p>Chicken or beef, wrapped fresh to order.</p></div>
+    <div class="dish"><h3>Drinks <b>₦ —</b></h3><p>Soft drinks, juices and chilled water.</p></div>
+  </div>
+  <p class="note">Prices show as "₦ —" until you send your price list.</p>
+</section>
+
+<section id="order">
+  <h2>How to order</h2>
+  <p class="sub">No app to download. Customers order the way they already chat.</p>
+  <div class="steps">
+    <div class="step"><b>Pick your food</b><p>Browse the menu on any phone.</p></div>
+    <div class="step"><b>Send your order</b><p>One tap opens WhatsApp with the order written out.</p></div>
+    <div class="step"><b>Pay & collect</b><p>Pay by transfer or card, then pick up or get it delivered.</p></div>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div>
+    <h2>Visit us</h2>
+    <dl>
+      <dt>Address</dt><dd>Awolowo Avenue, Ibadan</dd>
+      <dt>Opening hours</dt><dd>Example: Mon–Sun, 10am–10pm</dd>
+      <dt>Follow us</dt><dd>Facebook: King Bistro and Grille</dd>
+    </dl>
+  </div>
+  <div>
+    <h2>Events & bulk orders</h2>
+    <p class="sub">Birthdays, office lunches and parties: send the date and number of guests and we'll send a quote.</p>
+    <a class="btn main" href="#order">Ask for a quote</a>
+  </div>
+</section>
+
+<footer>© King Bistro and Grille, Ibadan. Demo website. Not live.</footer>
+</body>
+</html>
