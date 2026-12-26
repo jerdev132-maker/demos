@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="UTF-8">
+<title>Corner Basket Store</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+:root{
+    --primary:#2E7D32;
+    --secondary:#66BB6A;
+    --bg:#F5F5F5;
+    --text:#212121;
+    --accent:#FFEB3B;
+    font-family:Arial,Helvetica,sans-serif;
+}
+body{
+    margin:0;
+    background:var(--bg);
+    color:var(--text);
+    line-height:1.5;
+}
+header{
+    background:var(--primary);
+    color:#fff;
+    text-align:center;
+    padding:2rem 1rem;
+}
+header h1{
+    margin:0;
+    font-size:1.8rem;
+}
+section{
+    padding:1.5rem 1rem;
+    max-width:600px;
+    margin:auto;
+}
+h2{
+    color:var(--primary);
+    margin-top:0;
+    font-size:1.4rem;
+}
+.product-grid{
+    display:grid;
+    gap:1rem;
+    grid-template-columns:repeat(auto-fill,minmax(140px,1fr));
+}
+.product{
+    background:#fff;
+    border-radius:8px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    padding:0.8rem;
+    text-align:center;
+}
+.product span{
+    display:block;
+    margin-top:0.4rem;
+    font-weight:bold;
+}
+.button{
+    display:inline-block;
+    background:var(--secondary);
+    color:#fff;
+    padding:0.8rem 1.2rem;
+    border-radius:5px;
+    text-decoration:none;
+    font-weight:bold;
+    text-align:center;
+    margin:1rem 0;
+}
+footer{
+    background:var(--primary);
+    color:#fff;
+    text-align:center;
+    padding:1rem;
+    font-size:0.9rem;
+}
+.social{
+    margin:0.5rem 0;
+}
+.social a{
+    color:#fff;
+    margin:0 0.5rem;
+    text-decoration:none;
+}
+</style>
+</head>
+<body><div style="background:#222;color:#f5f5f5;font:14px system-ui,sans-serif;text-align:center;padding:8px 12px">Sample website. The business, products, prices and contact details are made up to show what your website could look like.</div>
+<header>
+    <h1>🛒 Corner Basket Store</h1>
+    <p>12 Example Street, a Nigerian city</p>
+</header>
+
+<section>
+    <h2>What we offer</h2>
+    <div class="product-grid">
+        <div class="product">
+            <p>🥖 Bread</p>
+            <span>₦ —</span>
+        </div>
+        <div class="product">
+            <p>🥛 Milk (1 L)</p>
+            <span>₦ —</span>
+        </div>
+        <div class="product">
+            <p>🍚 Rice (5 kg)</p>
+            <span>₦ —</span>
+        </div>
+        <div class="product">
+            <p>🧽 Detergent</p>
+            <span>₦ —</span>
+        </div>
+        <div class="product">
+            <p>🍎 Apples (1 kg)</p>
+            <span>₦ —</span>
+        </div>
+        <div class="product">
+            <p>🥚 Eggs (12)</p>
+            <span>₦ —</span>
+        </div>
+    </div>
+    <a href="#contact" class="button">Order / Book via WhatsApp</a>
+</section>
+
+<section>
+    <h2>Opening Hours</h2>
+    <p>Monday – Sunday: <strong>Example</strong></p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>📞 WhatsApp: <a href="https://wa.me/2340000000000" style="color:var(--primary);">+234 000 000 0000</a></p>
+    <p>✉️ Email: <a href="mailto:hello@example.com" style="color:var(--primary);">hello@example.com</a></p>
+    <div class="social">
+        <a href="#" aria-label="Facebook">🌐</a>
+        <a href="#" aria-label="Instagram">📸</a>
+        <a href="#" aria-label="Twitter">🐦</a>
+    </div>
+</section>
+
+<footer>
+    © Corner Basket Store
+</footer>
+</body>
+</html>
